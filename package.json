@@ -1,0 +1,48 @@
+{
+  "name": "dostevent-linter",
+  "version": "1.0.0",
+  "description": "Production-grade CLI linter for DostEvent JSON validation",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli/index.ts",
+    "lint": "eslint 'src/**/*.ts'",
+    "lint:fix": "eslint 'src/**/*.ts' --fix",
+    "format": "prettier --write 'src/**/*.ts'",
+    "format:check": "prettier --check 'src/**/*.ts'",
+    "type-check": "tsc --noEmit",
+    "clean": "rm -rf dist",
+    "validate:sample": "npm run build && node dist/cli/index.js validate samples/valid/complete-example.json",
+    "validate:all": "npm run build && node dist/cli/index.js batch 'samples/**/*.json' -v",
+    "precommit": "npm run lint && npm run type-check"
+  },
+  "keywords": [
+    "linter",
+    "validator",
+    "json",
+    "cli",
+    "dostevent"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/glob": "^8.1.0",
+    "@types/node": "^24.10.1",
+    "@typescript-eslint/eslint-plugin": "^8.46.4",
+    "@typescript-eslint/parser": "^8.46.4",
+    "eslint": "^9.39.1",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.4",
+    "prettier": "^3.6.2",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^14.0.2",
+    "glob": "^11.0.3",
+    "zod": "^4.1.12"
+  }
+}

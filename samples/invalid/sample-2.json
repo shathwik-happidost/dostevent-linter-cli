@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "timestamp": "2025-11-15",
+  "eventId": "not-a-uuid",
+  "sessionId": "session-abc-123",
+  "sourceEntityId": "Invalid_Format",
+  "isAiGenerated": "true",
+  "sourceEntityEndPoint": "not-a-url",
+  "destinationEntityEndPoint": "https://api.receiver.com/events",
+  "apiKeyId": "key-123",
+  "message": {},
+  "payload": {}
+}

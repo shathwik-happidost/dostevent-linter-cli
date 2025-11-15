@@ -1,0 +1,27 @@
+{
+  "version": "1.0.2",
+  "timestamp": "2025-11-15T12:30:00Z",
+  "eventId": "550e8400-e29b-41d4-a716-446655440000",
+  "eventType": "notification",
+  "eventHint": "checkout",
+  "sessionId": "session-abc-123",
+  "sourceEntityId": "com.happi.dostai.ecommerce",
+  "isAiGenerated": true,
+  "sourceEntityEndPoint": "https://api.example.com/events/send",
+  "destinationEntityEndPoint": "https://api.receiver.com/events/receive",
+  "apiKeyId": "api-key-prod-12345",
+  "message": {
+    "text": "Your order is ready for checkout",
+    "priority": "high"
+  },
+  "location": {
+    "latitude": 12.9716,
+    "longitude": 77.5946,
+    "city": "Bengaluru"
+  },
+  "payload": {
+    "orderId": "ORD-2025-001",
+    "items": ["product-1", "product-2"],
+    "total": 2499.99
+  }
+}

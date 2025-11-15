@@ -1,0 +1,14 @@
+{
+  "version": "1.0.2",
+  "timestamp": "2025-11-15T12:30:00Z",
+  "eventId": "550e8400-e29b-41d4-a716-446655440000",
+  "sessionId": "session-abc-123",
+  "sourceEntityId": "com.example.app",
+  "isAiGenerated": true,
+  "sourceEntityEndPoint": "not-a-url",
+  "destinationEntityEndPoint": "https://api.receiver.com",
+  "apiKeyId": "key-123",
+  "message": {},
+  "payload": {}
+}
+    
